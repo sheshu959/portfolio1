@@ -37,7 +37,6 @@ window.PORTFOLIO_DATA = {
       caption: "Structured logic, backend foundations, and analytical querying.",
       skills: [
         { name: "Python", note: "Data analysis, scripting & problem solving" },
-        { name: "Java", note: "Object-oriented design & Spring Boot backends" },
         { name: "SQL", note: "Relational queries, joins & schema modeling" }
       ]
     },
@@ -47,8 +46,7 @@ window.PORTFOLIO_DATA = {
       caption: "Semantic interfaces, responsive layout systems, and interactivity.",
       skills: [
         { name: "HTML", note: "Accessible semantic document architecture" },
-        { name: "CSS", note: "Modern layouts, grid, motion & responsiveness" },
-        { name: "JavaScript", note: "Interactive DOM engineering & web applications" }
+        { name: "CSS", note: "Modern layouts, grid, motion & responsiveness" }
       ]
     },
     {
