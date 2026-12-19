@@ -1,0 +1,12 @@
+{
+  "name": "naga-sheshu-portfolio",
+  "version": "1.0.0",
+  "description": "Personal developer portfolio of LakkiReddy Naga sheshu Reddy — Software Engineer & Developer.",
+  "private": true,
+  "scripts": {
+    "start": "npx --yes serve . -l 5500",
+    "dev": "python -m http.server 5500"
+  },
+  "author": "LakkiReddy Naga sheshu Reddy <luckyreddy3214@gmail.com>",
+  "license": "MIT"
+}
